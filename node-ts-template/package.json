@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "npx tsx index.ts"
+    "start": "npx tsx index.ts",
+    "dev": "nodemon --exec \"npx tsx\" index.ts"
   },
   "type": "module",
   "keywords": [],
@@ -12,6 +13,10 @@
   "license": "ISC",
   "dependencies": {
     "@types/express": "^5.0.0",
-    "express": "^4.21.1"
+    "express": "^4.21.1",
+    "tsx": "^4.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
   }
 }
